@@ -1,0 +1,10 @@
+{
+  "name": "quicksheet-mtr",
+  "version": "1.0.0",
+  "description": "Network route tracer with per-hop RTT stats and packet loss (like mtr/traceroute)",
+  "author": "Deskworks",
+  "prefixes": ["mtr:"],
+  "entry": "dotnet run --project QuickSheetMtr/QuickSheetMtr.csproj",
+  "params": ["host"],
+  "refresh_interval": 30
+}
